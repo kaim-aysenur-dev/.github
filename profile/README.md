@@ -197,7 +197,7 @@ The systems and tools our two fields run on. Attackers and defenders often reach
 
 ## Work
 
-**[Our Routine](https://ikimizin-rutini.vercel.app)**<br/>
+**Our Routine** &nbsp;·&nbsp; private<br/>
 A scroll-driven story and daily tracker we designed and built together.<br/>
 <sub>Next.js · React · TypeScript · Canvas · Postgres</sub>
 
