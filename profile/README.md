@@ -1,18 +1,35 @@
-<p align="center"><img src="https://raw.githubusercontent.com/kaim-aysenur-dev/.github/main/profile/afis.svg" alt="Kaim & Ayşenur: gece, bir şato, iki ışıklı pencere ve bir kalp" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kaim-aysenur-dev/.github/main/profile/tutulma.webp" alt="Kaim & Ayşenur. Birbirini örten iki karanlık cisim, kenarlarından sızan ışık. Alttaki işaretler çözülünce okunur: görünenden fazlası var." width="100%" /></p>
 
-<p align="center">İki kişilik bir atölye. Kendimiz için, severek yaptığımız şeyler burada.</p>
+<p align="center"><i>İki cisim aynı hizaya gelince gündüz susar.<br/>Burada olan biten de biraz öyle.</i></p>
 
-## İkimizin Rutini
+<br/>
 
-<a href="https://ikimizin-rutini.vercel.app"><img src="https://raw.githubusercontent.com/kaim-aysenur-dev/ikimizin-rutini/HEAD/docs/kareler/acilis.jpg" alt="İkimizin Rutini açılış sahnesi: piksel art şato odası" width="100%" /></a>
+<details>
+<summary><b>I</b> &nbsp;·&nbsp; Aralık duran kapı</summary>
+<br/>
 
-Piksel art bir şatoda geçen kaydırmalı hikâye ve günlük rutin paneli. Sayfayı aşağı kaydırdıkça gün ilerler: sabah antrenmanı, yağmurlu bahçe, kütüphane, gece şömine başı. İçeride bakım adımları, öğünler, antrenmanlar ve her biriyle kazanılan XP var.
+**İkimizin Rutini.** Aşağı indikçe gün ilerler: sabah, yağmur, kütüphane, gece yarısı ateşi. İçeride iki kişinin günlüğü tutulur; her alışkanlık bir iz, her iz bir seviye.
 
-**[Siteyi aç](https://ikimizin-rutini.vercel.app)** · **[Koda bak](https://github.com/kaim-aysenur-dev/ikimizin-rutini)**
+[İçeri gir](https://ikimizin-rutini.vercel.app) &nbsp;·&nbsp; [Nasıl kurulduğuna bak](https://github.com/kaim-aysenur-dev/ikimizin-rutini)
 
-| | |
-|---|---|
-| **Arayüz** | Next.js 16 (App Router), React 19, TypeScript |
-| **Çizim** | Canvas üzerinde elle çizilen piksel art |
-| **Veri** | Neon Postgres, Cloudinary |
-| **Yayın** | Vercel |
+<sub>Next.js 16 · React 19 · TypeScript · Canvas · Neon Postgres · Cloudinary · Vercel</sub>
+
+</details>
+
+<details>
+<summary><b>II</b> &nbsp;·&nbsp; Kilitli kapı</summary>
+<br/>
+
+Arkasından ışık sızıyor. Kod yazılıyor, yazılar cisme dönüşüyor.
+
+<sub>Three.js · GLSL · Python · ffmpeg</sub>
+
+</details>
+
+<details>
+<summary><b>III</b> &nbsp;·&nbsp; ☽ ◇ ⌁ ◑ △</summary>
+<br/>
+
+Henüz değil.
+
+</details>
