@@ -197,6 +197,10 @@ The systems and tools our two fields run on. Attackers and defenders often reach
 
 ## Work
 
+**[beacon-hunter](https://github.com/kaim-aysenur-dev/beacon-hunter)** &nbsp;·&nbsp; [roadmap](https://github.com/orgs/kaim-aysenur-dev/projects/1)<br/>
+An implant that hides still has to call home. This finds the rhythm in Zeek logs, and reports where it fails as plainly as where it works.<br/>
+<sub>Python · scikit-learn · Zeek · MITRE ATT&CK</sub>
+
 **Our Routine** &nbsp;·&nbsp; private<br/>
 A scroll-driven story and daily tracker we designed and built together.<br/>
 <sub>Next.js · React · TypeScript · Canvas · Postgres</sub>
@@ -221,4 +225,5 @@ Tools that turn a topic, or a reference clip, into finished vertical video. No s
 
 <br/>
 
-<p align="center"><sub>Everything here is for defense, research and learning.</sub></p>
+<p align="center"><sub>Everything here is for defense, research and learning.<br/>
+<a href="https://github.com/kaim-aysenur-dev/.github/blob/main/SECURITY.md">Report a vulnerability</a> &nbsp;·&nbsp; <a href="https://github.com/kaim-aysenur-dev/.github/blob/main/CONTRIBUTING.md">Contributing</a> &nbsp;·&nbsp; <a href="https://github.com/kaim-aysenur-dev/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></sub></p>
