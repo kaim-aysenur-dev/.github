@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/kaim-aysenur-dev/.github/main/profile/tutulma.webp" alt="Kaim & Ayşenur. Birbirini örten iki karanlık cisim, kenarlarından sızan ışık. Alttaki işaretler çözülünce okunur: görünenden fazlası var." width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kaim-aysenur-dev/.github/main/profile/tutulma.webp?v=2" alt="Kaim & Ayşenur. Birbirini örten iki karanlık cisim, kenarlarından sızan ışık. Alttaki işaretler çözülünce okunur: görünenden fazlası var." width="100%" /></p>
 
 <p align="center"><i>İki cisim aynı hizaya gelince gündüz susar.<br/>Burada olan biten de biraz öyle.</i></p>
 
